@@ -3,7 +3,7 @@
 Info regarding creation different Editor customizations. 
 
 ### AssetPostprocessor
-Example - Test\Assets\Scripts\Editor updated MakeUIImage.cs
+Example - Test\Assets\Scripts\Editor updated MakeUIImage.cs\
 Run code on Event
-- OnPreprocessTexture()
+- OnPreprocessTexture() - when some texture imported in Unity Project folder with running Unity Editor
 - OnPostprocessTexture(Texture2D texture)
