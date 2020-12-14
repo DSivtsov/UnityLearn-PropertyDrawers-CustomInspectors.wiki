@@ -1,20 +1,17 @@
 ## When to choose a custom editor vs. property drawer
 
-### mambo_2
-[from forum.unity.com](https://forum.unity.com/threads/when-to-choose-a-custom-editor-vs-property-drawer.333306/#post-2159902)
+_mambo_2_ [from forum.unity.com](https://forum.unity.com/threads/when-to-choose-a-custom-editor-vs-property-drawer.333306/#post-2159902)
 
 custom inspectors draw how a class fields should look.
 property drawers draw how a property should look.
 
 so if you have a property you want to customize and only that property then just go with property drawers, less work since you only have to tag that property with your custom attribute, without having to create a new editor class every time, for sake of simplicity property drawers are generic meaning they deal with the type, so if you create a property drawer for a string type you can choose to implement it for every string field you define or not using attributes, custom inspectors will draw your class no matter and you will have a hard time referencing a property everytime.
 
-### TonyLi
-[from forum.unity.com](https://forum.unity.com/threads/when-to-choose-a-custom-editor-vs-property-drawer.333306/#post-2161879)
+_TonyLi_ [from forum.unity.com](https://forum.unity.com/threads/when-to-choose-a-custom-editor-vs-property-drawer.333306/#post-2161879)
 
 In practical terms, opt for property drawers whenever you can, which is along the same lines @mambo_2 suggested. Even if you have a class with several different variables with their own property drawers, it's usually better than a custom editor, especially when you add in other attribute tags such as [Space], [Header], etc. You'll almost certainly end up using at least some of those property drawers elsewhere. This avoids duplicate code. And, if you add a new variable, you don't need to update a custom editor to be able to see it in the inspector(...)
 
-### BMayne
-[from forum.unity.com](https://forum.unity.com/threads/when-to-choose-a-custom-editor-vs-property-drawer.333306/#post-2302232)
+_BMayne_ [from forum.unity.com](https://forum.unity.com/threads/when-to-choose-a-custom-editor-vs-property-drawer.333306/#post-2302232)
 
 Custom Editor: Used for drawing a UnityEngine.Object class in full.
 Property Drawer: Used from drawing a nested class, struct, or Attribute inside of a UnityEngine.Object
