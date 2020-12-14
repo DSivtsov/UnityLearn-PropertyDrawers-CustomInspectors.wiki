@@ -19,7 +19,7 @@ Property Drawer: Used from drawing a nested class, struct, or Attribute inside o
 
 **Here is a few other comparisons**
 
-* Property Drawers work only with Serialized Properties ⇒ Editor Windows can get the instance.*
+* Property Drawers work only with Serialized Properties ⇒ Editor Windows can get the instance.
 
 If you have a custom Property Drawer for a class that is not a MonoBehavior or ScriptableObject there is not an easy way to get the instance of the class you are currently editing. With SerializedProperties you can only get the objectReferenceValue back as a UnityEngine.Object which your class will not be.
 
