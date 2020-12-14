@@ -2,6 +2,8 @@
 
 Info regarding creation different Editor customizations. 
 
+[Editing Custom editor vs Property drawer](https://github.com/DSivtsov/UnityLearn-PropertyDrawers-CustomInspectors/wiki/Custom-editor-vs-Property-drawer/_edit)
+
 ## AssetPostprocessor
 Example - Test\Assets\Scripts\Editor updated MakeUIImage.cs\
 Run code on Event
