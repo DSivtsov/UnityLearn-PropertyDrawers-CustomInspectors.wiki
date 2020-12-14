@@ -19,3 +19,20 @@ Property | Description
 serializedObject | SerializedObject representing the object or objects being inspected.
 target | The object being inspected.
 targets | An array of all the object being inspected.
+
+In case of use the **SerializedObject & SerializedProperty** you must get the reference to corresponding property by
+```cs
+    public void OnEnable()
+    {
+        this.positionProperty = this.serializedObject.FindProperty("m_LocalPosition");
+        this.rotationProperty = this.serializedObject.FindProperty("m_LocalRotation");
+        this.scaleProperty = this.serializedObject.FindProperty("m_LocalScale");
+    }
+```
+or by casting **taget** to demanding type
+```cs
+    public void OnEnable()
+    {
+        Transform transform = (Transform)this.target;
+    }
+```
